@@ -4,7 +4,7 @@ Folder strcutre of go-biler somewhat like laravel. ( This whole boiler-plat is a
 
 Folders inside **Frontend** Folder
 * config
-   * **app.json ( App config file )**
+   * **app.json ( App config file - Backend uses this fil e )**
    * **static.json ( static routes )**
 * node_modules ( Will be generated when you install node modules )
 * resources
